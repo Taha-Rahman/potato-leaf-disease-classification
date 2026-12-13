@@ -1,0 +1,4 @@
+variant,test_acc_%,macro_F1_%,train-val gap (pts),mean_acc_diff_vs_full
+CNN,63.25 ± 9.06,63.10 ± 9.01,19.53,+0.00
+CNN | no augmentation,72.93 ± 3.79,72.60 ± 3.64,15.72,+9.68
+CNN | no dropout-L2,94.89 ± 0.47,94.65 ± 0.53,0.87,+31.64

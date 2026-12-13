@@ -1,0 +1,18 @@
+{
+  "BASE_SEED": 42,
+  "QUICK_TEST": false,
+  "N_FOLDS": 5,
+  "REPEATS": 1,
+  "IMG_SIZE": [
+    128,
+    128
+  ],
+  "BATCH_SIZE": 32,
+  "MAX_EPOCHS": 50,
+  "PATIENCE": 10,
+  "LR": 0.0003,
+  "USE_PRETRAINED": true,
+  "RUN_ABLATION": true,
+  "NEAR_DUP_MAE": null,
+  "tensorflow": "2.21.0"
+}

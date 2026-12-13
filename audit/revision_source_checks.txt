@@ -1,0 +1,6 @@
+Selected primary-source checks in this revision:
+Mondal et al. 2026: https://doi.org/10.1038/s41598-025-34406-4 (authors, year, 99.54% PlantVillage, 87.50% Mendeley).
+Nawaz et al. 2026: https://doi.org/10.3389/fpls.2026.1720276 (authors, year, classification accuracy 99.41%, detection framework).
+Guo et al. 2017: https://proceedings.mlr.press/v70/guo17a.html (calibration reference).
+Kaggle PLD landing page returned no readable licence lines; permission and provenance remain unverified.
+Prior source_audit.csv retained. These checks are not a complete re-audit of all 53 references.

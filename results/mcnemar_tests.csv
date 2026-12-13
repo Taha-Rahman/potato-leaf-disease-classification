@@ -1,0 +1,16 @@
+model_A,model_B,A_right_B_wrong,A_wrong_B_right,p_raw,p_holm,significant_0.05
+CNN,AlexNet-inspired,26,1435,0.0,0.0,True
+CNN,GoogLeNet-inspired,44,1346,0.0,0.0,True
+CNN,CNN-Inception hybrid,48,1389,0.0,0.0,True
+CNN,MobileNetV2 (transfer),34,1434,0.0,0.0,True
+CNN,ResNet50V2 (transfer),55,1420,0.0,0.0,True
+AlexNet-inspired,GoogLeNet-inspired,136,29,9.068302280288044e-18,9.068302280288043e-17,True
+AlexNet-inspired,CNN-Inception hybrid,104,36,7.600909757854836e-09,6.080727806283869e-08,True
+AlexNet-inspired,MobileNetV2 (transfer),70,61,0.48472021812853044,0.48472021812853044,False
+AlexNet-inspired,ResNet50V2 (transfer),107,63,0.000918749608175408,0.0045937480408770395,True
+GoogLeNet-inspired,CNN-Inception hybrid,62,101,0.002802729240437866,0.011210916961751465,True
+GoogLeNet-inspired,MobileNetV2 (transfer),57,155,1.1590525688028608e-11,1.0431473119225748e-10,True
+GoogLeNet-inspired,ResNet50V2 (transfer),94,157,8.409275713334821e-05,0.0005045565428000892,True
+CNN-Inception hybrid,MobileNetV2 (transfer),64,123,1.9142511571063997e-05,0.00013399758099744797,True
+CNN-Inception hybrid,ResNet50V2 (transfer),98,122,0.12078552644297022,0.24157105288594044,False
+MobileNetV2 (transfer),ResNet50V2 (transfer),83,48,0.002828895514273519,0.011210916961751465,True

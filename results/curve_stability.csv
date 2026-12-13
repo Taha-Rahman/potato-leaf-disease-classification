@@ -1,0 +1,7 @@
+model,epochs_val_acc_dropped_>=10pts,mean_abs_val_acc_change_after_ep5,train-val_acc_gap_at_best_epoch,hit_epoch_cap
+CNN,0.2,0.0414,0.1953,0.0
+AlexNet-inspired,0.4,0.0392,-0.0001,0.0
+GoogLeNet-inspired,1.0,0.0502,-0.0078,0.0
+CNN-Inception hybrid,0.8,0.0435,-0.0008,0.2
+MobileNetV2 (transfer),0.0,0.012,0.0058,0.0
+ResNet50V2 (transfer),0.0,0.0118,0.0138,0.0
